@@ -1,0 +1,10 @@
+toml
+name = "zzpai2046"  # 可以改成你的项目名，用字母和短横线就行
+
+[build]
+command = "npm run build"
+cwd = "/"
+
+[build.upload]
+format = "static"
+dir = "dist"
